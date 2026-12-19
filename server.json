@@ -3,12 +3,28 @@
   "name": "pro.ireceipt/ireceipt-pro",
   "title": "iReceipt.pro",
   "description": "Hosted MCP for iReceipt.pro: author, validate and preview HTML templates rendered to PDF and images.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://ireceipt.pro",
   "repository": {
     "url": "https://github.com/ireceipt-pro/mcp-setup",
     "source": "github"
   },
+  "icons": [
+    {
+      "src": "https://ireceipt.pro/android-chrome-512x512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    },
+    {
+      "src": "https://ireceipt.pro/android-chrome-192x192.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "192x192"
+      ]
+    }
+  ],
   "remotes": [
     {
       "type": "streamable-http",
